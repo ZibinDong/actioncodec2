@@ -2,10 +2,10 @@
 
 Official implementation of **ActionCodec2: A Streaming Action Tokenizer**.
 
-![arXiv](https://img.shields.io/badge/arXiv-b31b1b)
+[![arXiv](https://img.shields.io/badge/arXiv-2611.15490-b31b1b)](https://arxiv.org/abs/2611.15490)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E)](https://huggingface.co/collections/ZibinDong/actioncodec2-6ab6c4860ee90a881dda0a8b)
-![Project Page](https://img.shields.io/badge/Project%20Page-4285F4)
-![Paper](https://img.shields.io/badge/Paper-34A853)
+[![Project Page](https://img.shields.io/badge/Project%20Page-4285F4)](https://zibindong.github.io/actioncodec2-page/)
+[![Paper](https://img.shields.io/badge/Paper-34A853)](https://arxiv.org/pdf/2611.15490)
 
 - **Paper edition**: first- and second-order tokenizers used in the paper, with 5 mm translation precision and 4,096 tokens per profile.
 - **Extended edition**: retrained after additional cleaning and filtering of the pretraining data, with 1/5/10 mm translation precision and 1k–16k vocabulary options.
@@ -28,9 +28,9 @@ uv pip install -e '.[cuda]'
 
 | Dataset | First order | Second order |
 | --- | --- | --- |
-| LIBERO | `ZibinDong/G05_ActionCodec2-1st_LIBERO` | `ZibinDong/G05_ActionCodec2-2nd_LIBERO` |
-| Bridge / SimplerEnv | `ZibinDong/G05_ActionCodec2-1st_SimplerEnv` | `ZibinDong/G05_ActionCodec2-2nd_SimplerEnv` |
-| DROID | `ZibinDong/G05_ActionCodec2-1st_DROID` | `ZibinDong/G05_ActionCodec2-2nd_DROID` |
+| LIBERO | [`ZibinDong/G05_ActionCodec2-1st_LIBERO`](https://huggingface.co/ZibinDong/G05_ActionCodec2-1st_LIBERO) | [`ZibinDong/G05_ActionCodec2-2nd_LIBERO`](https://huggingface.co/ZibinDong/G05_ActionCodec2-2nd_LIBERO) |
+| Bridge / SimplerEnv | [`ZibinDong/G05_ActionCodec2-1st_SimplerEnv`](https://huggingface.co/ZibinDong/G05_ActionCodec2-1st_SimplerEnv) | [`ZibinDong/G05_ActionCodec2-2nd_SimplerEnv`](https://huggingface.co/ZibinDong/G05_ActionCodec2-2nd_SimplerEnv) |
+| DROID | [`ZibinDong/G05_ActionCodec2-1st_DROID`](https://huggingface.co/ZibinDong/G05_ActionCodec2-1st_DROID) | [`ZibinDong/G05_ActionCodec2-2nd_DROID`](https://huggingface.co/ZibinDong/G05_ActionCodec2-2nd_DROID) |
 
 Start a policy server:
 
